@@ -12,6 +12,8 @@ STORES = {
                            "serviceLabel": "Google review · Service department"},
     "oakland-acura": {"name": "Oakland Acura", "serviceTab": "Service & parts",
                       "serviceLabel": "Google review · Service & parts"},
+    "oakland-kia": {"name": "Oakland Kia", "serviceTab": "Service & parts",
+                    "serviceLabel": "Google review · Service & parts"},
 }
 STARS = {"ONE": 1, "TWO": 2, "THREE": 3, "FOUR": 4, "FIVE": 5}
 
